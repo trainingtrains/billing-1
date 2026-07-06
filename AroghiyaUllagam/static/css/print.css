@@ -1,0 +1,178 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Courier New', monospace; background: #f5f5f5; }
+
+/* ===== DEFAULT RECEIPT (80MM THERMAL) ===== */
+.receipt {
+  width: 310px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px 18px;
+  border: 1px solid #ddd;
+}
+
+/* ===== PAPER SIZE STYLES ===== */
+/* A4 Size */
+body.paper-a4 .receipt {
+  width: 210mm;
+  height: auto;
+  padding: 15mm;
+  margin: 10mm auto;
+}
+
+body.paper-a4 .receipt-header { margin-bottom: 8px; }
+body.paper-a4 .receipt-header h1 { font-size: 22px; }
+body.paper-a4 .receipt-header .address { font-size: 11px; }
+body.paper-a4 .receipt-meta { margin-bottom: 8px; }
+body.paper-a4 .meta-row { font-size: 12px; padding: 4px 0; }
+body.paper-a4 .receipt-table th { font-size: 11px; padding: 6px 4px; }
+body.paper-a4 .receipt-table td { font-size: 12px; padding: 5px 4px; }
+body.paper-a4 .total-row { font-size: 12px; }
+body.paper-a4 .total-row.grand { font-size: 16px; }
+
+/* Letter Size */
+body.paper-letter .receipt {
+  width: 8.5in;
+  height: auto;
+  padding: 0.75in;
+  margin: 0.5in auto;
+}
+
+body.paper-letter .receipt-header { margin-bottom: 8px; }
+body.paper-letter .receipt-header h1 { font-size: 20px; }
+body.paper-letter .receipt-header .address { font-size: 10px; }
+body.paper-letter .receipt-meta { margin-bottom: 8px; }
+body.paper-letter .meta-row { font-size: 11px; padding: 3px 0; }
+body.paper-letter .receipt-table th { font-size: 10px; padding: 5px 3px; }
+body.paper-letter .receipt-table td { font-size: 11px; padding: 4px 3px; }
+body.paper-letter .total-row { font-size: 11px; }
+body.paper-letter .total-row.grand { font-size: 15px; }
+
+/* Legal Size */
+body.paper-legal .receipt {
+  width: 8.5in;
+  height: auto;
+  padding: 0.75in;
+  margin: 0.5in auto;
+}
+
+body.paper-legal .receipt-header { margin-bottom: 10px; }
+body.paper-legal .receipt-header h1 { font-size: 24px; }
+body.paper-legal .receipt-header .address { font-size: 11px; }
+body.paper-legal .receipt-meta { margin-bottom: 10px; }
+body.paper-legal .meta-row { font-size: 13px; padding: 5px 0; }
+body.paper-legal .receipt-table th { font-size: 12px; padding: 7px 4px; }
+body.paper-legal .receipt-table td { font-size: 13px; padding: 6px 4px; }
+body.paper-legal .total-row { font-size: 13px; }
+body.paper-legal .total-row.grand { font-size: 17px; }
+
+/* Thermal 80mm (Default) */
+body.paper-thermal80 .receipt {
+  width: 80mm;
+  padding: 8mm 6mm;
+  margin: 10mm auto;
+}
+
+.receipt-header { text-align: center; margin-bottom: 12px; }
+.receipt-logo { font-size: 32px; margin-bottom: 4px; }
+.receipt-header h1 { font-size: 18px; font-weight: 700; letter-spacing: 1px; }
+.receipt-header .subtitle { font-size: 11px; font-weight: 600; color: #2d6a4f; margin: 2px 0; letter-spacing: 0.5px; }
+.receipt-header .tamil { font-family: 'Noto Sans Tamil', serif; font-size: 12px; color: #555; margin: 2px 0; }
+.receipt-header .address { font-size: 10px; color: #666; margin: 2px 0; }
+.receipt-header .social-links { font-size: 10px; color: #555; margin: 4px 0; line-height: 1.35; }
+.receipt-header .social-links span { display: block; }
+.receipt-header .gst-info { font-size: 10px; color: #2d6a4f; font-weight: 600; margin: 4px 0 2px; letter-spacing: 0.3px; }
+
+.divider { border: none; border-top: 1px solid #ccc; margin: 10px 0; }
+.divider.dashed { border-top-style: dashed; }
+
+.receipt-meta { margin-bottom: 4px; }
+.meta-row { display: flex; justify-content: space-between; font-size: 11px; padding: 2px 0; }
+
+.receipt-table { width: 100%; border-collapse: collapse; margin-bottom: 4px; }
+.receipt-table th {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  padding: 5px 3px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+.receipt-table th:last-child, .receipt-table td:last-child { text-align: right; }
+.receipt-table td { font-size: 11px; padding: 4px 3px; }
+.receipt-table tbody tr { border-bottom: 1px dotted #eee; }
+
+.receipt-totals { margin-top: 4px; }
+.total-row { display: flex; justify-content: space-between; font-size: 11px; padding: 3px 0; }
+.total-row.grand { font-size: 14px; font-weight: 800; border-top: 1.5px solid #333; padding-top: 6px; margin-top: 3px; }
+
+.receipt-footer { text-align: center; margin-top: 12px; font-size: 11px; color: #555; }
+.receipt-footer .tamil { font-family: 'Noto Sans Tamil', serif; font-size: 12px; font-weight: 700; color: #333; margin: 4px 0; }
+.receipt-footer .small { font-size: 9px; color: #999; margin-top: 3px; }
+.shipment-message { font-size: 12px; font-weight: 700; color: #2d6a4f; margin-bottom: 8px; padding: 4px 0; border-top: 1px solid #ccc; border-bottom: 1px solid #ccc; }
+.barcode { font-size: 16px; letter-spacing: 3px; margin: 8px 0 2px; color: #333; }
+
+/* ===== PRINT CONTROLS ===== */
+.print-controls {
+  margin: 20px auto;
+  width: 95%;
+  max-width: 600px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.printer-size-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.printer-size-selector label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.printer-size-selector select {
+  padding: 8px 12px;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+  transition: border-color .15s;
+}
+
+.printer-size-selector select:hover,
+.printer-size-selector select:focus {
+  border-color: #2d6a4f;
+  outline: none;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+}
+
+@media print {
+  body { background: #fff; }
+  .print-controls { display: none !important; }
+  .no-print { display: none !important; }
+  
+  .receipt { border: none; }
+  
+  /* Print-specific sizes */
+  body.paper-thermal80 { @page { margin: 0; size: 80mm auto; } }
+  body.paper-a4 { @page { margin: 0; size: A4; } }
+  body.paper-letter { @page { margin: 0; size: letter; } }
+  body.paper-legal { @page { margin: 0; size: legal; } }
+}

@@ -1,0 +1,1466 @@
+[
+  {
+    "id": "BILL0001",
+    "date": "2026-06-30 10:48:20",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 2000,
+    "discount": 0,
+    "tax": 100,
+    "total": 2100,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0002",
+    "date": "2026-06-30 10:49:08",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 385,
+    "discount": 0,
+    "tax": 19.25,
+    "total": 404.25,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0003",
+    "date": "2026-06-30 10:50:22",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 430,
+    "discount": 0,
+    "tax": 21.5,
+    "total": 451.5,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0004",
+    "date": "2026-06-30 10:51:12",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 1180,
+    "discount": 0,
+    "tax": 59,
+    "total": 1239,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0005",
+    "date": "2026-06-30 10:53:19",
+    "user": "harish",
+    "customer": "harish",
+    "items": [
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 615,
+    "discount": 0,
+    "tax": 30.75,
+    "total": 645.75,
+    "payment_mode": "Card"
+  },
+  {
+    "id": "BILL0006",
+    "date": "2026-06-30 10:57:46",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 185,
+    "discount": 0,
+    "tax": 9.25,
+    "total": 194.25,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0007",
+    "date": "2026-06-30 11:04:21",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 4
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 4
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 2205,
+    "discount": 0,
+    "tax": 110.25,
+    "total": 2315.25,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0008",
+    "date": "2026-06-30 11:04:47",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 1210,
+    "discount": 0,
+    "tax": 60.5,
+    "total": 1270.5,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0009",
+    "date": "2026-06-30 11:07:44",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 790,
+    "discount": 0,
+    "tax": 39.5,
+    "total": 829.5,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0010",
+    "date": "2026-06-30 11:08:03",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 2
+      }
+    ],
+    "subtotal": 1245,
+    "discount": 0,
+    "tax": 62.25,
+    "total": 1307.25,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0011",
+    "date": "2026-06-30 12:02:18",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 2
+      }
+    ],
+    "subtotal": 625,
+    "discount": 0,
+    "tax": 31.25,
+    "total": 656.25,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0012",
+    "date": "2026-06-30 12:30:23",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 2
+      }
+    ],
+    "subtotal": 810,
+    "discount": 0,
+    "tax": 40.5,
+    "total": 850.5,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0013",
+    "date": "2026-06-30 12:31:20",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 590,
+    "discount": 59,
+    "tax": 26.55,
+    "total": 557.55,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0014",
+    "date": "2026-06-30 12:38:31",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 2
+      }
+    ],
+    "subtotal": 825,
+    "discount": 0,
+    "tax": 41.25,
+    "total": 866.25,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0015",
+    "date": "2026-06-30 12:39:36",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 1000,
+    "discount": 0,
+    "tax": 50,
+    "total": 1050,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0016",
+    "date": "2026-06-30 12:42:39",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 970,
+    "discount": 0,
+    "tax": 48.5,
+    "total": 1018.5,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0017",
+    "date": "2026-06-30 12:43:58",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 3
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 1175,
+    "discount": 0,
+    "tax": 58.75,
+    "total": 1233.75,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0018",
+    "date": "2026-06-30 12:48:36",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 1400,
+    "discount": 0,
+    "tax": 70,
+    "total": 1470,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0019",
+    "date": "2026-07-01 10:39:52",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 2
+      }
+    ],
+    "subtotal": 1355,
+    "discount": 0,
+    "tax": 67.75,
+    "total": 1422.75,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0020",
+    "date": "2026-07-01 10:54:53",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 615,
+    "discount": 0,
+    "tax": 30.75,
+    "total": 645.75,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0021",
+    "date": "2026-07-01 10:57:34",
+    "user": "krish",
+    "customer": "krish",
+    "items": [
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 630,
+    "discount": 0,
+    "tax": 31.5,
+    "total": 661.5,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0022",
+    "date": "2026-07-01 12:52:52",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 990,
+    "discount": 0,
+    "tax": 49.5,
+    "total": 1039.5,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0023",
+    "date": "2026-07-01 12:56:01",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 790,
+    "discount": 0,
+    "tax": 39.5,
+    "total": 829.5,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0024",
+    "date": "2026-07-01 13:01:30",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 990,
+    "discount": 0,
+    "tax": 49.5,
+    "total": 1039.5,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0025",
+    "date": "2026-07-01 13:03:55",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "items": [
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 830,
+    "discount": 0,
+    "tax": 41.5,
+    "total": 871.5,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0026",
+    "date": "2026-07-01 13:18:01",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 1000,
+    "discount": 0,
+    "tax": 50,
+    "total": 1050,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0027",
+    "date": "2026-07-01 13:18:02",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 2
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 1000,
+    "discount": 0,
+    "tax": 50,
+    "total": 1050,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0028",
+    "date": "2026-07-01 13:22:18",
+    "user": "sachin",
+    "customer": "sachin",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 615,
+    "discount": 0,
+    "tax": 30.75,
+    "total": 645.75,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0029",
+    "date": "2026-07-01 13:24:50",
+    "user": "krish",
+    "customer": "krish",
+    "items": [
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 2
+      }
+    ],
+    "subtotal": 640,
+    "discount": 0,
+    "tax": 32,
+    "total": 672,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0030",
+    "date": "2026-07-01 13:51:49",
+    "user": "sachin",
+    "customer": "sachin",
+    "customer_number": "9486587579",
+    "bill_creator": "krish",
+    "items": [
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 405,
+    "discount": 0,
+    "tax": 20.25,
+    "total": 425.25,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0031",
+    "date": "2026-07-01 14:00:37",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "customer_number": "",
+    "bill_creator": "",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 615,
+    "discount": 0,
+    "tax": 30.75,
+    "total": 645.75,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0032",
+    "date": "2026-07-02 09:59:40",
+    "user": "krish",
+    "customer": "krish",
+    "customer_number": "",
+    "bill_creator": "",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 615,
+    "discount": 0,
+    "tax": 30.75,
+    "total": 645.75,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0033",
+    "date": "2026-07-02 10:09:58",
+    "user": "sachin",
+    "customer": "sachin",
+    "customer_number": "",
+    "bill_creator": "",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 615,
+    "discount": 0,
+    "tax": 30.75,
+    "total": 645.75,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0034",
+    "date": "2026-07-02 11:51:11",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "customer_number": "",
+    "bill_creator": "",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 1180,
+    "discount": 0,
+    "tax": 59,
+    "total": 1239,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0035",
+    "date": "2026-07-02 12:01:35",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "customer_number": "",
+    "bill_creator": "",
+    "items": [
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 600,
+    "discount": 0,
+    "tax": 30,
+    "total": 630,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0036",
+    "date": "2026-07-03 11:35:22",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "customer_number": "",
+    "bill_creator": "",
+    "items": [
+      {
+        "id": "P0001",
+        "name": "தேங்காய் எண்ணெய்",
+        "price": 185,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0002",
+        "name": "எள்ளு எண்ணெய்",
+        "price": 220,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0003",
+        "name": "கடலை எண்ணெய்",
+        "price": 210,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0004",
+        "name": "சூரியகாந்தி எண்ணெய்",
+        "price": 190,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 980,
+    "discount": 0,
+    "tax": 49,
+    "total": 1029,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0037",
+    "date": "2026-07-06 11:08:21",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "customer_number": "",
+    "bill_creator": "",
+    "items": [
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 375,
+    "discount": 0,
+    "tax": 18.75,
+    "total": 393.75,
+    "payment_mode": "Cash"
+  },
+  {
+    "id": "BILL0038",
+    "date": "2026-07-06 11:08:24",
+    "user": "Walk-in",
+    "customer": "Walk-in",
+    "customer_number": "",
+    "bill_creator": "",
+    "items": [
+      {
+        "id": "P0005",
+        "name": "கடுகு எண்ணெய்",
+        "price": 200,
+        "unit": "litre",
+        "qty": 1
+      },
+      {
+        "id": "P0006",
+        "name": "நிலச்சீறு எண்ணெய்",
+        "price": 175,
+        "unit": "litre",
+        "qty": 1
+      }
+    ],
+    "subtotal": 375,
+    "discount": 0,
+    "tax": 18.75,
+    "total": 393.75,
+    "payment_mode": "Cash"
+  }
+]

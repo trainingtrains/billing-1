@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aroghiya Ullagam</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, system-ui, sans-serif;
+      background: #f4f7f3;
+      color: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 0; }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 20px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #2d6a4f 0%, #68b984 100%);
+      color: white;
+      border-radius: 24px;
+      padding: 44px 32px;
+      box-shadow: 0 20px 50px rgba(0,0,0,.1);
+    }
+    .hero h1 { margin: 0 0 16px; font-size: clamp(2rem, 3vw, 3.1rem); letter-spacing: -0.04em; line-height: 1.05; }
+    .hero p { margin: 0 0 24px; font-size: 1rem; line-height: 1.8; max-width: 680px; }
+    .tag { display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,.16); padding: 10px 14px; border-radius: 999px; font-weight: 600; font-size: .95rem; }
+    .grid { display: grid; gap: 20px; margin-top: 32px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .card { background: white; border-radius: 20px; padding: 24px; box-shadow: 0 14px 30px rgba(15, 23, 42, .08); border: 1px solid rgba(15,23,42,.05); }
+    .card h2 { margin: 0 0 10px; font-size: 1.15rem; }
+    .card p { margin: 0; line-height: 1.7; color: #475569; }
+    .footer { margin-top: 40px; display: grid; gap: 12px; }
+    .footer a { color: #2d6a4f; text-decoration: none; font-weight: 600; }
+    .footer .note { color: #475569; }
+    .button { display: inline-flex; align-items: center; justify-content: center; background: white; color: #1f2937; border-radius: 999px; padding: 14px 22px; text-decoration: none; font-weight: 700; box-shadow: 0 12px 30px rgba(15,23,42,.12); transition: transform .2s ease, box-shadow .2s ease; }
+    .button:hover { transform: translateY(-1px); box-shadow: 0 18px 40px rgba(15,23,42,.16); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="tag">🌿 Aroghiya Ullagam</div>
+      <h1>Woodpressed Oil Company</h1>
+      <p>This hosted URL now shows your Firebase Hosting page. To serve the full billing app, the Flask backend must be deployed separately or run locally.</p>
+      <a class="button" href="https://aroghiyaullagam-e78eb.web.app">Open hosted URL</a>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Firebase Hosting</h2>
+        <p>Your static site is hosted from the <code>public/</code> folder. This page replaces the default Firebase welcome screen.</p>
+      </div>
+      <div class="card">
+        <h2>Backend</h2>
+        <p>The Python Flask backend in <code>AroghiyaUllagam/app.py</code> is not served by Firebase Hosting directly.</p>
+      </div>
+      <div class="card">
+        <h2>Published URL</h2>
+        <p><strong>https://aroghiyaullagam-e78eb.web.app</strong></p>
+      </div>
+      <div class="card">
+        <h2>Next step</h2>
+        <p>Replace this page with your real UI files and run <code>firebase deploy --only hosting</code> again.</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="note">Contact info:</p>
+      <a href="https://wa.me/919942527845" target="_blank">WhatsApp: 9942527845</a>
+      <a href="https://instagram.com/aroghiyaullagam_official" target="_blank">Instagram: @aroghiyaullagam_official</a>
+      <a href="https://facebook.com/aroghiyaullagam" target="_blank">Facebook: aroghiyaullagam</a>
+      <a href="https://youtube.com" target="_blank">YouTube: aroghiyaullagam woodpressed oil company</a>
+    </div>
+  </div>
+</body>
+</html>

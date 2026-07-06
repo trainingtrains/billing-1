@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Bill {{ bill.id }} — Aroghiya Ullagam</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/print.css') }}"/>
+</head>
+<body>
+  <div class="receipt">
+    <div class="receipt-header">
+      <div class="receipt-logo">🌿</div>
+      <h1>Aroghiya Ullagam</h1>
+      <p class="subtitle">Woodpressed Oil Company</p>
+      <p class="tamil">ஆரோக்கிய உலகம்</p>
+      <p class="address">Near Vinayagar Kovil Mullamparappu</p>
+      <p class="address">Erode - 638115</p>
+      <p class="address">📞 9942527845 / 8778400001 | 📧 aroghiyaullagam@gmail.com</p>
+      <p class="social-links">
+        <span>WhatsApp: 9942527845 / 8778400001</span>
+        <span>Instagram: @aroghiyaullagam_official</span>
+        <span>Facebook: aroghiyaullagam</span>
+        <span>YouTube: aroghiyaullagam woodpressed oil company</span>
+      </p>
+      <p class="gst-info">GST No: 33ATJPP9621NZ3</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="receipt-meta">
+      <div class="meta-row">
+        <span>Bill No:</span>
+        <strong>{{ bill.id }}</strong>
+      </div>
+      <div class="meta-row">
+        <span>Date:</span>
+        <strong>{{ bill.date }}</strong>
+      </div>
+      <div class="meta-row">
+        <span>Customer:</span>
+        <strong>{{ bill.customer }}</strong>
+      </div>
+      {% if bill.customer_number %}
+      <div class="meta-row">
+        <span>Phone:</span>
+        <strong>{{ bill.customer_number }}</strong>
+      </div>
+      {% endif %}
+      <div class="meta-row">
+        <span>Created By:</span>
+        <strong>{{ bill.bill_creator or 'Admin' }}</strong>
+      </div>
+      <div class="meta-row">
+        <span>Payment:</span>
+        <strong>{{ bill.payment_mode }}</strong>
+      </div>
+    </div>
+    <div class="divider dashed"></div>
+
+    <table class="receipt-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Item</th>
+          <th>Qty</th>
+          <th>Rate</th>
+          <th>Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for item in bill['items'] %}
+        <tr>
+          <td>{{ loop.index }}</td>
+          <td>{{ item.name }}</td>
+          <td>{{ item.qty }} {{ item.unit }}</td>
+          <td>₹{{ "%.2f"|format(item.price) }}</td>
+          <td>₹{{ "%.2f"|format(item.qty * item.price) }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <div class="divider dashed"></div>
+
+    <div class="receipt-totals">
+      <div class="total-row">
+        <span>Subtotal</span>
+        <span>₹{{ "%.2f"|format(bill.subtotal) }}</span>
+      </div>
+      {% if bill.discount > 0 %}
+      <div class="total-row">
+        <span>Discount</span>
+        <span>-₹{{ "%.2f"|format(bill.discount) }}</span>
+      </div>
+      {% endif %}
+      <div class="total-row">
+        <span>Tax (5%)</span>
+        <span>₹{{ "%.2f"|format(bill.tax) }}</span>
+      </div>
+      <div class="total-row grand">
+        <span>TOTAL</span>
+        <span>₹{{ "%.2f"|format(bill.total) }}</span>
+      </div>
+    </div>
+    <div class="divider"></div>
+
+    <div class="receipt-footer">
+      <p class="shipment-message">🚚 Pan India Shipment Available</p>
+      <p>Thank you for shopping with us!</p>
+      <p class="tamil">நன்றி! மீண்டும் வாருங்கள்</p>
+      <p class="small">Goods once sold will not be taken back.</p>
+      <div class="barcode">▌▌█▌▌▌█▌█▌▌▌█▌▌█▌▌█▌█▌▌</div>
+      <p class="small">{{ bill.id }}</p>
+    </div>
+  </div>
+  <div class="no-print print-controls">
+    <div class="printer-size-selector">
+      <label for="paper-size">Paper Size:</label>
+      <select id="paper-size">
+        <option value="thermal80">Thermal 80mm (Receipt)</option>
+        <option value="a4">A4 (210 x 297 mm)</option>
+        <option value="letter">Letter (8.5 x 11")</option>
+        <option value="legal">Legal (8.5 x 14")</option>
+      </select>
+    </div>
+    <div class="button-group">
+      <button onclick="handlePrint()" style="padding:10px 24px;background:#2d6a4f;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:14px">🖨 Print</button>
+      <button onclick="window.close()" style="padding:10px 24px;background:#6c757d;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:14px;margin-left:8px">✖ Close</button>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='js/print.js') }}"></script>
+</body>
+</html>
